@@ -5,7 +5,7 @@ Full-stack e-commerce web application built with MongoDB, Express, React (Vite),
 ## Project Structure
 
 - `ecommerce-backend/` — Express REST API, Mongoose models, JWT auth, RBAC middleware, and RapidMiner association-rule recommendation endpoint.
-- `ecommerce-frontend/ecommerce-frontend/` — React + Vite storefront with Redux Toolkit state management, React Router, Axios, and responsive Bootstrap UI.
+- `ecommerce-frontend/` — React + Vite storefront with Redux Toolkit state management, React Router, Axios, and responsive Bootstrap UI.
 
 ## Backend Setup
 
@@ -38,7 +38,7 @@ npm run dev
 ## Frontend Setup
 
 ```bash
-cd ecommerce-frontend/ecommerce-frontend
+cd ecommerce-frontend
 npm install
 ```
 
